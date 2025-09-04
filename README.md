@@ -53,7 +53,7 @@ movies-api/
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/gMoraes1/API-Filmes.git
+git https://github.com/gMoraes1/API-FILMES-FastApi.git
 cd API-Filmes
 Construa e execute a aplicação com Docker Compose:
 docker compose up 
